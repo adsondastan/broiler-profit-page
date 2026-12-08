@@ -6,7 +6,7 @@ import farmerMan from "../assets/farmer-man.jpg.asset.json";
 import farmerWoman from "../assets/farmer-woman.jpg.asset.json";
 import poultryFarm from "../assets/poultry-farm.png.asset.json";
 
-const checkoutUrl = "https://checkout.escalepay.com/4516843";
+const checkoutUrl = "https://checkout.escalepay.com/2598792";
 
 const lessons = [
   ["🐣", "Choosing your chicks", "How to pick healthy day-old chicks and where to buy them in South Africa."],
